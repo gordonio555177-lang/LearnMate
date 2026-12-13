@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "751541536312",
+    "project_id": "learnmate-af86f",
+    "storage_bucket": "learnmate-af86f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:751541536312:android:659d14e5cda120b3f5c8cd",
+        "android_client_info": {
+          "package_name": "com.example.learnmate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6KjboOy86_00i6sL1PxpLJaxpOhAiM34"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
