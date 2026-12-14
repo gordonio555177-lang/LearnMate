@@ -390,7 +390,7 @@ class _QuizTakingScreenState extends State<QuizTakingScreen> {
                                     fontSize: 13,
                                     color: selected
                                         ? const Color(0xFF3E2723)
-                                        : const Color(0xFF5D4037),
+                                        : AppColors.heading(context),
                                   ),
                                 ),
                               ),
@@ -404,7 +404,7 @@ class _QuizTakingScreenState extends State<QuizTakingScreen> {
                                   fontWeight: FontWeight.w500,
                                   color: selected
                                       ? Colors.white
-                                      : const Color(0xFF1A1A1A),
+                                      : AppColors.text(context),
                                 ),
                               ),
                             ),
